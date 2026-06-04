@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Micca Agri | Trusted Agricultural Solutions in Namibia</title>
+    <meta name="description" content="Learn about Micca Agri, a trusted Namibian agricultural agency providing soil analysis, crop programmes, animal health solutions, water filtration systems and farming support.">
+    <meta name="keywords" content="Micca Agri, agriculture Namibia, farming solutions, soil analysis, crop programmes, animal health, water filtration">
+
+    <link href="mycssfile.css" rel="stylesheet" type="text/css"/>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/micca-agri-logo.jpg" alt="Micca Agri Logo">
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="products_services.html">Products & Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <div class="about-container">
+                <div class="about-text">
+                    <h2>About Micca Agri</h2>
+                    <p>Micca Agri is a relationship-driven agricultural agency that has been supporting farmers for over 12 years. The business was built on strong personal relationships, trust, and word-of-mouth within the farming community. Over time, Micca Agri has grown into a trusted partner for farmers by providing reliable agricultural products and services such as soil sampling, leaf analysis, customised crop programs, animal health solutions, water filtration systems, and fire protection.</p>
+                </div>
+
+                <div class="about-image">
+                    <img src="images/micca-agri-supporting-farmers.jpg" alt="Micca Agri team supporting local farmers with agricultural products and services">
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Our Mission</h2>
+            <p>Our mission at Micca Agri is to support farmers by providing reliable agricultural products, expert guidance, and practical solutions that improve productivity and sustainability. We aim to build long-term relationships with our clients through trusted advice and quality service.</p>
+        </section>
+        
+        <section>
+            <h2>Our Focus Areas</h2>
+            <ul>
+                <li>Animal Health</li>
+                <li>Crop nutrition</li>
+                <li>Fire protection solutions</li>
+                <li>Leaf analysis</li>
+                <li>Soil analysis</li>
+                <li>Water filtration solutions</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div id="truck-line">
+            <div id="truck">⛟</div>
+        </div>
+
+        <p>&copy; 2026 Micca Agri. All rights reserved.</p>
+        <p>Company Registration Number: CC/2021/07978</p>
+    </footer>
+
+    <script>
+
+    // Moving truck animation
+
+        let position=0;
+
+        function moveTruck(){
+
+            position +=5;
+
+            document.getElementById("truck").style.left=
+                position + "px";
+
+            // Reset truck position
+            if (position>window.innerWidth){
+                position=-100;
+            }
+        }
+
+        // Move truck every 50 milliseconds
+        setInterval(moveTruck, 50);
+
+    </script>
+
+</body>
+
+</html>

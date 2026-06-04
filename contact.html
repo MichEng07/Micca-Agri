@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Micca Agri | Agricultural Products and Farming Solutions in Namibia</title>
+    <meta name="description" content="Contact Micca Agri in Windhoek, Namibia for agricultural products, soil analysis, crop programmes, animal health solutions, water filtration systems and farming support services.">
+    <meta name="keywords" content="Micca Agri contact, agriculture Namibia, farming solutions, soil analysis, animal health products, water filtration, Windhoek">
+
+    <link href="mycssfile.css" rel="stylesheet" type="text/css"/>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <img src="images/micca-agri-logo.jpg" alt="Micca Agri Logo" width="170">
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products_services.html">Products & Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+        <div id="clock-container">
+          🕒 <span id="clock"></span>
+        </div>
+
+    <main>
+
+        <section class="contact-row">
+
+            <div class="contact-card">
+                <h2>Contact Us</h2>
+
+                <p>
+                    <span class="label">EMAIL</span>
+                    <a href="mailto:michellev@micca.com.na">michellev@micca.com.na</a>
+                </p>
+
+                <p>
+                    <span class="label">TELEPHONE</span>
+                <a href="tel:+26461231311">+264 61 231 311</a>
+                </p>
+
+                <p>
+                    <span class="label">ADDRESS</span>
+                    Windmill Industrial Complex, Unit 12,<br>
+                    Dante Street, Prosperita,<br>
+                    Windhoek, Namibia
+                </p>
+            </div>
+
+            <div class="map-card">
+                <h2>Where to Find Us</h2>
+
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3092.9179202943583!2d17.072967639020977!3d-22.626549027999936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1c0b1a97b105f5a9%3A0xf9ebb9718980d8d7!2sDante%20St%2C%20Windhoek!5e1!3m2!1sen!2sna!4v1773409208989!5m2!1sen!2sna" width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </section>
+            
+        <section class="form-card">
+            <h2>Send Us a Message</h2>
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfuBy6s8QfesKAcQlifaOSBkdgtuXvsgQGcp6rhT499vKn9cg/viewform?embedded=true" width="600" height="300" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+
+        </section>
+                    
+    </main>
+
+    <footer>
+        <div id="truck-line">
+            <div id="truck">⛟</div>
+        </div>
+
+        <p>&copy; 2026 Micca Agri. All rights reserved.</p>
+        <p>Company Registration Number: CC/2021/07978</p>
+    </footer>
+
+    <script>
+
+        // Function to display the time
+        function showTime(){
+
+            const d =new Date();
+
+            let hours=d.getHours();
+            let minutes=d.getMinutes();
+            let seconds=d.getSeconds();
+
+        // Add zero in front of numbers below 10
+        if(minutes<10){
+            minutes="0" + minutes;
+        }
+
+        if(seconds<10){
+            seconds="0" + seconds;
+        }
+
+        // Display the time
+        document.getElementById("clock").textContent=
+            hours+":" + minutes + ":" + seconds;
+        }
+
+        // Run clock immediately
+        showTime();
+
+        // Update every second
+        setInterval(showTime, 1000);
+
+        // Moving truck animation
+
+        let position=0;
+
+        function moveTruck(){
+
+            position +=5;
+
+            document.getElementById("truck").style.left=
+                position + "px";
+
+            // Reset truck position
+            if (position>window.innerWidth){
+                position=-100;
+            }
+        }
+
+        // Move truck every 50 milliseconds
+        setInterval(moveTruck, 50);
+
+    </script>
+
+</body>
+
+</html>

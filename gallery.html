@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micca Agri Gallery | Agricultural Products, Training and Farming Activities</title>
+    <meta name="description" content="Browse the Micca Agri gallery showcasing agricultural training, soil analysis, fire protection demonstrations, water filtration systems, farming activities and community events in Namibia.">
+    <meta name="keywords" content="Micca Agri gallery, agricultural training, farming activities, soil analysis, fire protection, water filtration, Namibia agriculture">
+
+    <link href="mycssfile.css" rel="stylesheet" type="text/css"/>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/micca-agri-logo.jpg" alt="Micca Agri Logo">
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products_services.html">Products & Services</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="gallery-header">
+            <h1>Micca Agri Agricultural Gallery</h1>
+            <p>Explore images showcasing Micca Agri's agricultural services, farmer training events, soil analysis activities, fire protection demonstrations, water filtration installations and community engagement initiatives across Namibia.</p>
+        </section>
+
+        <section class="gallery-section">
+            <div class="layout-container">
+                <div class="image-box">
+                    <img src="images/farm-training-event.jpg" alt="Farmers attending agricultural training provided by Micca Agri">
+                </div>
+
+                <div class="image-box">
+                    <img src="images/fire-protection-demonstration.jpg" alt="Fire protection demonstration for agricultural land management">
+                </div>
+
+                <div class="image-box">
+                    <img src="images/leaf-analysis-service.jpg" alt="Leaf analysis process used to assess crop nutrient levels">
+                </div>
+
+                <div class="image-box">
+                    <img src="images/micca-agri-community-giveaway.jpg" alt="Micca Agri community giveaway event for local farmers">
+                </div>
+
+                <div class="image-box">
+                    <img src="images/competition-prize-winner.jpg" alt="Prize winner receiving products during a Micca Agri event">
+                </div>
+
+                <div class="image-box">
+                    <img src="images/water-filtration-system.jpg" alt="Water filtration system used for agricultural water treatment">
+                </div>
+
+                <div class="image-box">
+                    <img src="images/farm-livestock.jpg" alt="Farm livestock supported through animal health programmes">
+                </div>
+
+                <div class="image-box">
+                    <img src="images/namibian-rhino.jpg" alt="Wildlife conservation and agricultural sustainability in Namibia">
+                </div>
+
+                <div class="image-box">
+                    <img src="images/micca-agri-promotional-banner.jpg" alt="Micca Agri promotional banner displaying agricultural solutions">
+                </div>
+
+                <div class="image-box">
+                    <img src="images/agricultural-training-session.jpg" alt="Agricultural training session presented by Micca Agri">
+                </div>
+
+                <div class="image-box">
+                    <img src="images/kyron-product-giveaway.jpg" alt="Kyron product giveaway organised by Micca Agri">
+                </div>
+
+                <div class="image-box">
+                    <img src="images/kyron-promotional-event.jpg" alt="Participants attending a Kyron promotional event">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div id="truck-line">
+            <div id="truck">⛟</div>
+        </div>
+
+        <p>&copy; 2026 Micca Agri. All rights reserved.</p>
+        <p>Company Registration Number: CC/2021/07978</p>
+    </footer>
+
+    <script>
+
+        // Moving truck animation
+
+        let position=0;
+
+        function moveTruck(){
+
+            position +=5;
+
+            document.getElementById("truck").style.left=
+                position + "px";
+
+            // Reset truck position
+            if (position>window.innerWidth){
+                position=-100;
+            }
+        }
+
+        // Move truck every 50 milliseconds
+        setInterval(moveTruck, 50);
+
+    </script>
+
+</body>
+
+</html>

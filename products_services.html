@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micca Agri Products and Services | Agricultural Solutions in Namibia</title>
+    <meta name="description" content="Explore Micca Agri's agricultural products and services, including soil sampling, leaf analysis, crop programmes, animal health products, fire protection solutions and water filtration systems in Namibia.">
+    <meta name="keywords" content="Micca Agri, agricultural products, agricultural services, soil sampling, leaf analysis, crop programmes, animal health products, fire protection, water filtration, Namibia farming">
+
+    <link href="mycssfile.css" rel="stylesheet" type="text/css"/>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/micca-agri-logo.jpg" alt="Micca Agri Logo">
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products_services.html" class="active">Products & Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Micca Agri Products and Services</h1>
+            <p>We offer a range of products and services designed to support farmers and improve agricultural productivity. Our services include soil sampling, leaf analysis, customised crop programs, fire protection solutions, and the installation of water filtration systems. We also supply high-quality products such as soil nutrition products, fire protection equipment, animal health products, and water treatment solutions.</p>
+        </section>
+
+        <section>
+            <h2>Service List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product/Service</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Animal Health Products</td>
+                        <td>Trusted animal health products to support livestock care and wellbeing</td>
+                    </tr>
+                    <tr>
+                        <td>Customised Crop Programs</td>
+                        <td>Developing crop plans based on soil and plant needs</td>
+                    </tr>
+                    <tr>
+                        <td>Fire Protection Solutions</td>
+                        <td>Providing fire prevention and protection solutions</td>
+                    </tr>
+                    <tr>
+                        <td>Leaf Analysis</td>
+                        <td>Provides insights into plant nutrition to improve crop performance</td>
+                    </tr>
+                    <tr>
+                        <td>Soil Sampling</td>
+                        <td>Testing soil to understand nutrient needs</td>
+                    </tr>
+                    <tr>
+                        <td>Water Filtration</td>
+                        <td>Solutions for clean and safe water use</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2 class="center-heading">Featured Images</h2>
+
+            <div class="featured-images">
+                <div class="image-box">
+                    <img src="images/leaf-analysis-service.jpg" alt="Leaf analysis process used to access crop nutrient levels">
+                    <p>Leaf Analysis Process</p>
+                </div>
+
+                <div class="image-box">
+                    <img src="images/laquatwin-leaf-analysis-device.jpg" alt="LAQUAtwin leaf analysis device used for agricultural testing">
+                    <p>LAQUAtwin product</p>
+                </div>
+
+                <div class="image-box">
+                    <img src="images/water-filtration-system.jpg" alt="Water filtration system installed for agricultural water treatment">
+                    <p>Water Filtration System</p>
+                </div>
+
+                <div class="image-box">
+                    <img src="images/filtered-water-results.jpg" alt="Results showing improved water quality after filtration">
+                    <p>Filtered Water Results</p>
+                </div>
+                    
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div id="truck-line">
+            <div id="truck">⛟</div>
+        </div>
+
+        <p>&copy; 2026 Micca Agri. All rights reserved.</p>
+        <p>Company Registration Number: CC/2021/07978</p>
+    </footer>
+
+    <script>
+
+        // Moving truck animation
+
+        let position=0;
+
+        function moveTruck(){
+
+            position +=5;
+
+            document.getElementById("truck").style.left=
+                position + "px";
+
+            // Reset truck position
+            if (position>window.innerWidth){
+                position=-100;
+            }
+        }
+
+        // Move truck every 50 milliseconds
+        setInterval(moveTruck, 50);
+
+    </script>
+
+</body>
+
+</html>

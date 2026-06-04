@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micca Agri | Agricultural Products and Farming Solutions in Namibia</title>
+    <meta name="description" content="Micca Agri provides agricultural products, soil analysis, crop programmes, animal health solutions, water filtration systems and fire protection services for farmers in Namibia.">
+    <meta name="keywords" content="Micca Agri, agriculture Namibia, crop programmes, soil analysis, animal health products, water filtration systems, farming solutions">
+    <link href="mycssfile.css" rel="stylesheet" type="text/css"/>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src= "images/micca-agri-logo.jpg" alt="Micca Agri Logo">
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products_services.html">Products & Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Micca Agri Agricultural Products and Farming Solutions</h1>
+        <p>
+            Supporting farmers with trusted agricultural products, expert advice, and practical solutions for over 12 years.
+        </p>
+    </section>
+
+    <main>
+
+        <section>
+            <div class="content-row-float">
+                <p>
+                    For more than a decade, Micca Agri has been a trusted partner to farmers, providing reliable agricultural products, expert advice, and practical solutions. Our services include soil sampling, leaf analysis, customised crop programs, animal health solutions, water filtration systems, and fire protection.</p>
+                <p> We pride ourselves on building long-term relationships within the farming community by offering personalised support and solutions that are tailored to each client’s specific needs. Our team understands the challenges faced by modern farmers and is committed to delivering products and services that improve productivity, sustainability, and overall farm performance.</p>
+            </div>
+
+            <div class="home-images">
+                <img src="images/micca-agri-product-demonstration.jpg" alt="Micca Agri demonstrating agricultural products to farmers in Northern Namibia">
+                <img src="images/micca-agri-agricultural-banner.jpg" alt="Micca Agri agricultural products and farming solutions banner">
+            </div>
+        </section>
+
+        <section>
+            <h2>Our Services</h2>
+
+            <ul>
+                <li>Animal Health Products</li>
+                <li>Crop Programmes</li>
+                <li>Fire Protection Solutions</li>
+                <li>Leaf Analysis</li>
+                <li>Soil Analysis</li>
+                <li>Water Filtration Systems</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Why Choose Us</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Benefit</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Animal Health</td>
+                        <td>Supports livestock wellbeing</td>
+                    </tr>
+                    <tr>
+                        <td>Crop Programmes</td>
+                        <td>Maximises crop growth and productivity</td>
+                    </tr>
+                    <tr>
+                        <td>Fire Protection</td>
+                        <td>Protects crops, land, and property from fire damage</td>
+                    </tr>
+                    <tr>
+                        <td>Leaf Analysis</td>
+                        <td>Identifies nutrient deficiencies to improve crop health</td>
+                    </tr>
+                    <tr>
+                        <td>Soil Analysis</td>
+                        <td>Reveals soil nutrient levels to improve crop performance</td>
+                    </tr>
+                    <tr>
+                        <td>Water Filtration</td>
+                        <td>Improves water quality for safer and more reliable use</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <div id="truck-line">
+            <div id="truck">⛟</div>
+        </div>
+
+        <p>&copy; 2026 Micca Agri. All rights reserved.</p>
+        <p>Company Registration Number: CC/2021/07978</p>
+    </footer>
+
+    <script>
+
+        // Moving truck animation
+
+        let position=0;
+
+        function moveTruck(){
+
+            position +=5;
+
+            document.getElementById("truck").style.left=
+                position + "px";
+
+            // Reset truck position
+            if (position>window.innerWidth){
+                position=-100;
+            }
+        }
+
+        // Move truck every 50 milliseconds
+        setInterval(moveTruck, 50);
+
+    </script>
+
+</body>
+
+</html>
+
+

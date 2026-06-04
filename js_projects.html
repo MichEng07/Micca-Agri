@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>JavaScript Clock</title>
+
+    <style>
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #111;
+            color:white;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        h1{
+            color: #00ffcc;
+        }
+
+        #clock{
+            font-size: 50px;
+            margin-top: 20px;
+            color: #ffd166;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Fun with JavaScript</h1>
+
+    <h2>Live Digital Clock</h2>
+
+    <p id="clock"></p>
+
+    <h2>Delivery Truck Animation</h2>
+
+    <div id="road">
+        <div id="truck">⛟</div>
+    </div>
+
+    <script>
+
+        // Function to display the time
+        function showTime(){
+
+            const d =new Date();
+
+            let hours=d.getHours();
+            let minutes=d.getMinutes();
+
+        // Add zero in front of numbers below 10
+        if(minutes<10){
+            minutes="0" + minutes;
+        }
+
+        // Display the time
+        document.getElementById("clock").textContent=
+            hours+":" + minutes;
+        }
+
+        // Run clock immediately
+        showTime();
+
+        // Update every second
+        setInterval(showTime, 1000);
+
+        // Moving Truck
+        let position=-80;
+        function moveTruck(){
+            position +=2;
+            document.getElementById("truck").style.left=
+            position + "px";
+
+        // Restart after leaving screen
+        if (position>window.innerWidth)
+        position=-80;
+        }
+
+    setInterval(moveTruck, 20);
+
+    </script>
+
+</body>
+
+</html>
+
+
+
+
